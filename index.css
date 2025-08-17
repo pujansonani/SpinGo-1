@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn { @apply inline-flex items-center justify-center rounded-md px-5 py-3 font-semibold; }
+.btn-primary { @apply btn bg-brand-600 text-white hover:opacity-90 transition; }
+.btn-outline { @apply btn border border-brand-600 text-brand-600 hover:bg-brand-50 transition; }
+.card { @apply rounded-2xl border border-gray-200 shadow-sm p-6 bg-white; }
+.section { @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8; }
+.section-title { @apply text-2xl sm:text-3xl font-extrabold tracking-tight text-brand-800; }
